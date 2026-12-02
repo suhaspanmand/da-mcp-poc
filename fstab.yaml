@@ -1,4 +1,4 @@
 mountpoints:
   /:
-    url: https://da.live
+    url: https://da.live/suhaspanmand/da-mcp-poc
     type: markup
